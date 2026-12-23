@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://api.gitbook.com/gitbook-docs.yaml
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: XOOPS Mastop Go2 Tutorial
+  structure:
+    - type: space
+      key: space-mastop-go2-tutorial
+      title: XOOPS Mastop Go2 Tutorial
+      path: mastop-go2-tutorial
+      default: true
+      content:
+        directory: ./
